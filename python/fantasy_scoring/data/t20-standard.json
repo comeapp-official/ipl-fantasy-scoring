@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "format": "T20",
+  "name": "Standard T20 / IPL Fantasy Cricket Scoring Rules",
+  "reference_url": "https://come.app/fantasy-cricket/points/",
+  "squad_rules": {
+    "size": 11,
+    "credit_cap": 100.0,
+    "max_per_team": 10,
+    "roles": {
+      "WK": { "min": 1, "max": 8 },
+      "BAT": { "min": 1, "max": 8 },
+      "AR": { "min": 1, "max": 8 },
+      "BOWL": { "min": 1, "max": 8 }
+    },
+    "captain_multiplier": 2.0,
+    "vice_captain_multiplier": 1.5
+  },
+  "playing_xi": {
+    "in_announced_lineup": 4
+  },
+  "batting": {
+    "run": 1,
+    "boundary_four_bonus": 1,
+    "six_bonus": 2,
+    "milestones": [
+      { "min_runs": 100, "bonus": 16 },
+      { "min_runs": 50, "bonus": 8 },
+      { "min_runs": 30, "bonus": 4 }
+    ],
+    "duck_penalty": -2,
+    "duck_exempt_roles": ["BOWL"],
+    "strike_rate_min_balls": 10,
+    "strike_rate_exempt_roles": ["BOWL"],
+    "strike_rate_bands": [
+      { "min": 170.01, "max": null, "points": 6 },
+      { "min": 150.01, "max": 170.0, "points": 4 },
+      { "min": 130.0, "max": 150.0, "points": 2 },
+      { "min": 60.0, "max": 70.0, "points": -2 },
+      { "min": 50.0, "max": 59.99, "points": -4 },
+      { "min": null, "max": 49.99, "points": -6 }
+    ]
+  },
+  "bowling": {
+    "wicket": 25,
+    "lbw_or_bowled_bonus": 8,
+    "maiden_over": 12,
+    "wicket_hauls": [
+      { "min_wickets": 5, "bonus": 16 },
+      { "min_wickets": 4, "bonus": 8 },
+      { "min_wickets": 3, "bonus": 4 }
+    ],
+    "economy_min_overs": 2.0,
+    "economy_bands": [
+      { "min": null, "max": 4.99, "points": 6 },
+      { "min": 5.0, "max": 5.99, "points": 4 },
+      { "min": 6.0, "max": 7.0, "points": 2 },
+      { "min": 10.0, "max": 11.0, "points": -2 },
+      { "min": 11.01, "max": 12.0, "points": -4 },
+      { "min": 12.01, "max": null, "points": -6 }
+    ]
+  },
+  "fielding": {
+    "catch": 8,
+    "three_catch_bonus": 4,
+    "stumping": 12,
+    "run_out_direct": 12,
+    "run_out_indirect": 6
+  }
+}

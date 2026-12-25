@@ -10,7 +10,7 @@ readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
 authors = [
-  { name = "Come App Maintainers", email = "support@come.app" }
+  { name = "COME APK Maintainers", email = "support@come.app" }
 ]
 keywords = ["cricket", "ipl", "t20", "fantasy-cricket", "scoring", "sports-analytics"]
 classifiers = [
@@ -32,3 +32,6 @@ ipl-fantasy-score = "fantasy_scoring.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["python"]
+
+[tool.setuptools.package-data]
+fantasy_scoring = ["data/*.json"]

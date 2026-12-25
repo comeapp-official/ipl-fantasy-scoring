@@ -4,6 +4,16 @@
   "description": "Zero-dependency T20 / IPL fantasy cricket scoring rules dataset and 100-credit XI validator",
   "type": "module",
   "main": "js/index.mjs",
+  "exports": {
+    ".": "./js/index.mjs",
+    "./rules": "./rules/t20-standard.json"
+  },
+  "files": [
+    "js/index.mjs",
+    "rules/t20-standard.json",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "test": "node --test js/test.mjs"
   },
@@ -14,6 +24,14 @@
     "fantasy-cricket",
     "scoring"
   ],
+  "author": "COME APK Maintainers <support@come.app>",
   "homepage": "https://come.app/fantasy-cricket/points/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/comeapp-official/ipl-fantasy-scoring.git"
+  },
+  "bugs": {
+    "url": "https://github.com/comeapp-official/ipl-fantasy-scoring/issues"
+  },
   "license": "MIT"
 }

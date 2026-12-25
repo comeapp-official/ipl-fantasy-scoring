@@ -7,7 +7,9 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
-DEFAULT_RULES_PATH = Path(__file__).resolve().parents[2] / "rules" / "t20-standard.json"
+_PKG_RULES = Path(__file__).resolve().parent / "data" / "t20-standard.json"
+_REPO_RULES = Path(__file__).resolve().parents[2] / "rules" / "t20-standard.json"
+DEFAULT_RULES_PATH = _PKG_RULES if _PKG_RULES.is_file() else _REPO_RULES
 
 
 def load_rules(path: Path = DEFAULT_RULES_PATH) -> dict[str, Any]:
