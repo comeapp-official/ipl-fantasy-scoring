@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ipl-fantasy-scoring"
+version = "1.0.0"
+description = "Zero-dependency T20 / IPL fantasy cricket scoring rules dataset, Python & Node.js engines, and 100-credit XI validator"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Come App Maintainers", email = "support@come.app" }
+]
+keywords = ["cricket", "ipl", "t20", "fantasy-cricket", "scoring", "sports-analytics"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Games/Entertainment",
+]
+
+[project.urls]
+Homepage = "https://come.app/fantasy-cricket/points/"
+Documentation = "https://comeapp-official.github.io/#points-calc"
+Repository = "https://github.com/comeapp-official/ipl-fantasy-scoring"
+Issues = "https://github.com/comeapp-official/ipl-fantasy-scoring/issues"
+
+[project.scripts]
+ipl-fantasy-score = "fantasy_scoring.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["python"]

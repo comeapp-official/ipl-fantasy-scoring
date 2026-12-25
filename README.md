@@ -1,8 +1,12 @@
 # ipl-fantasy-scoring
 
+[![CI](https://github.com/comeapp-official/ipl-fantasy-scoring/actions/workflows/ci.yml/badge.svg)](https://github.com/comeapp-official/ipl-fantasy-scoring/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/comeapp-official/ipl-fantasy-scoring?display_name=tag)](https://github.com/comeapp-official/ipl-fantasy-scoring/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Open-source **T20 / IPL fantasy cricket scoring rules dataset** (`rules/t20-standard.json`) paired with zero-dependency **Python** and **Node.js** scoring engines and a **100-credit 11-player XI validator**.
 
-Maintained as a public cricket-analytics reference alongside the scoring and IPL matchday guides at [come.app/fantasy-cricket/points/](https://come.app/fantasy-cricket/points/) and [come.app/ipl/](https://come.app/ipl/).
+Try the interactive browser version at **[comeapp-official.github.io/#points-calc](https://comeapp-official.github.io/#points-calc)**, or read the full scoring & IPL matchday guides at [come.app/fantasy-cricket/points/](https://come.app/fantasy-cricket/points/) and [come.app/ipl/](https://come.app/ipl/).
 
 ## What Is Included
 
@@ -71,6 +75,7 @@ npm test
 
 ## References
 
+- Online Interactive Calculator: [https://comeapp-official.github.io/#points-calc](https://comeapp-official.github.io/#points-calc)
 - Fantasy Cricket Points Guide: [https://come.app/fantasy-cricket/points/](https://come.app/fantasy-cricket/points/)
 - IPL Matchday Overview: [https://come.app/ipl/](https://come.app/ipl/)
 - How to Play: [https://come.app/how-to-play/](https://come.app/how-to-play/)
