@@ -1,0 +1,19 @@
+{
+  "name": "ipl-fantasy-scoring",
+  "version": "1.0.0",
+  "description": "Zero-dependency T20 / IPL fantasy cricket scoring rules dataset and 100-credit XI validator",
+  "type": "module",
+  "main": "js/index.mjs",
+  "scripts": {
+    "test": "node --test js/test.mjs"
+  },
+  "keywords": [
+    "cricket",
+    "ipl",
+    "t20",
+    "fantasy-cricket",
+    "scoring"
+  ],
+  "homepage": "https://come.app/fantasy-cricket/points/",
+  "license": "MIT"
+}

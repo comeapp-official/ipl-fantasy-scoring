@@ -1,0 +1,16 @@
+{
+  "match": "Sample T20 Match (CSK vs MI)",
+  "players": [
+    { "name": "Keeper A", "team": "CSK", "role": "WK", "credits": 9.0, "runs": 38, "balls_faced": 24, "fours": 4, "sixes": 1, "catches": 1, "stumpings": 1 },
+    { "name": "Opener B", "team": "CSK", "role": "BAT", "credits": 9.5, "runs": 64, "balls_faced": 37, "fours": 6, "sixes": 3, "is_captain": true },
+    { "name": "Batter C", "team": "MI", "role": "BAT", "credits": 9.5, "runs": 46, "balls_faced": 31, "fours": 5, "sixes": 1, "catches": 1 },
+    { "name": "Finisher D", "team": "MI", "role": "BAT", "credits": 8.5, "runs": 29, "balls_faced": 15, "fours": 2, "sixes": 2 },
+    { "name": "Allrounder E", "team": "CSK", "role": "AR", "credits": 9.5, "runs": 28, "balls_faced": 18, "fours": 2, "sixes": 1, "wickets": 2, "overs": 4.0, "runs_conceded": 27, "catches": 1, "is_vice_captain": true },
+    { "name": "Allrounder F", "team": "MI", "role": "AR", "credits": 9.0, "runs": 19, "balls_faced": 13, "fours": 2, "wickets": 1, "overs": 3.0, "runs_conceded": 24 },
+    { "name": "Allrounder G", "team": "CSK", "role": "AR", "credits": 8.5, "runs": 12, "balls_faced": 9, "wickets": 1, "overs": 3.0, "runs_conceded": 21, "run_out_direct": 1 },
+    { "name": "Pacer H", "team": "MI", "role": "BOWL", "credits": 9.5, "wickets": 3, "lbw_or_bowled": 1, "overs": 4.0, "runs_conceded": 23 },
+    { "name": "Spinner I", "team": "CSK", "role": "BOWL", "credits": 9.0, "wickets": 2, "maidens": 1, "overs": 4.0, "runs_conceded": 22 },
+    { "name": "Pacer J", "team": "CSK", "role": "BOWL", "credits": 8.5, "wickets": 1, "overs": 4.0, "runs_conceded": 31, "catches": 1 },
+    { "name": "Spinner K", "team": "MI", "role": "BOWL", "credits": 8.0, "wickets": 1, "overs": 4.0, "runs_conceded": 29 }
+  ]
+}
