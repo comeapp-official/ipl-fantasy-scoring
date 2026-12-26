@@ -6,7 +6,7 @@
 
 Open-source **T20 / IPL fantasy cricket scoring rules dataset** (`rules/t20-standard.json`) paired with zero-dependency **Python** and **Node.js** scoring engines and a **100-credit 11-player XI validator**.
 
-Try the interactive browser version at **[comeapp-official.github.io/#points-calc](https://comeapp-official.github.io/#points-calc)**, or read the full scoring & IPL matchday guides at [come.app/fantasy-cricket/points/](https://come.app/fantasy-cricket/points/) and [come.app/ipl/](https://come.app/ipl/).
+Try the interactive browser version at **[comeapp-official.github.io/#points-calc](https://comeapp-official.github.io/#points-calc)**.
 
 ## What Is Included
 
@@ -78,7 +78,6 @@ npm test
 - Online Interactive Calculator: [https://comeapp-official.github.io/#points-calc](https://comeapp-official.github.io/#points-calc)
 - Fantasy Cricket Points Guide: [https://come.app/fantasy-cricket/points/](https://come.app/fantasy-cricket/points/)
 - IPL Matchday Overview: [https://come.app/ipl/](https://come.app/ipl/)
-- How to Play: [https://come.app/how-to-play/](https://come.app/how-to-play/)
 
 ## License
 
